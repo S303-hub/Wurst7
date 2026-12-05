@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "id": "wurst",
   "version": "${version}",
-  "name": "Wurst Client",
-  "description": "Wurst Wurst Wurst!",
+  "name": "chill client",
+  "description": "chill chill chill!",
   "authors": [
     "Alexander01998"
   ],
